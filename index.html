@@ -151,34 +151,34 @@
 
     /* Mobile responsiveness */
     @media (max-width: 768px) {
-      body{padding:0;background:linear-gradient(135deg,#0d9488 0%,#14b8a6 55%,#5eead4 100%);margin:0;height:100vh;overflow:hidden;}
+      body{padding:0;background:linear-gradient(135deg,#0d9488 0%,#14b8a6 55%,#5eead4 100%);margin:0;height:100vh;height:100dvh;overflow:hidden;position:fixed;width:100%;}
       .chat-container{
-        width:100vw;height:100vh;height:100dvh;border-radius:0;max-height:100vh;max-height:100dvh;border:none;box-shadow:none;
+        width:100vw;height:100vh;height:100dvh;border-radius:0;border:none;box-shadow:none;position:fixed;top:0;left:0;right:0;bottom:0;
       }
-      .chat-header{padding:15px 15px 12px 15px;padding-top:max(15px,env(safe-area-inset-top))}
-      .chat-header h1{font-size:22px;margin-bottom:3px}
-      .chat-header p{font-size:13px}
-      .chat-body{padding:12px;gap:10px;padding-bottom:8px}
+      .chat-header{padding:12px 15px 10px 15px;padding-top:max(12px,env(safe-area-inset-top));flex-shrink:0;}
+      .chat-header h1{font-size:20px;margin-bottom:2px}
+      .chat-header p{font-size:12px}
+      .chat-body{padding:10px;gap:10px;flex:1;min-height:0;overflow-y:auto;}
       .bot-message,.user-message,.promotion-message{
-        max-width:90%;padding:12px 16px;font-size:14px;border-radius:16px;
+        max-width:88%;padding:10px 14px;font-size:14px;border-radius:14px;
       }
-      .welcome-section{padding:16px 12px;margin-bottom:12px;border-radius:12px}
-      .welcome-section .icon{font-size:28px;margin-bottom:8px}
-      .welcome-section h3{font-size:16px;margin-bottom:6px}
-      .welcome-section p{font-size:13px;line-height:1.4;margin-bottom:0}
+      .welcome-section{padding:14px 12px;margin-bottom:10px;border-radius:12px}
+      .welcome-section .icon{font-size:24px;margin-bottom:6px}
+      .welcome-section h3{font-size:15px;margin-bottom:4px}
+      .welcome-section p{font-size:12px;line-height:1.3;margin-bottom:0;margin-top:4px}
       .chat-input{
-        padding:12px;padding-bottom:max(12px,env(safe-area-inset-bottom));gap:8px;flex-shrink:0;
+        padding:10px;padding-bottom:max(10px,env(safe-area-inset-bottom));gap:8px;flex-shrink:0;border-top:2px solid #e2e8f0;
       }
-      .chat-input input{padding:12px 16px;font-size:16px;border-radius:25px}
+      .chat-input input{padding:11px 15px;font-size:16px;border-radius:25px}
       .chat-input button{
-        padding:12px 18px;font-size:14px;border-radius:25px;min-width:70px;min-height:44px;
+        padding:11px 16px;font-size:14px;border-radius:25px;min-width:65px;min-height:42px;
       }
       .purchase-button{
-        padding:10px 18px;font-size:13px;min-width:150px;margin:6px 0;
-        border-radius:25px;min-height:40px;
+        padding:9px 16px;font-size:13px;min-width:140px;margin:6px 0;
+        border-radius:25px;min-height:38px;
       }
       .typing-indicator{padding:10px 14px;border-radius:14px}
-      .status-indicator{top:18px;right:18px;width:10px;height:10px}
+      .status-indicator{top:15px;right:15px;width:9px;height:9px}
       .connection-status{top:8px;padding:8px 16px;font-size:12px;border-radius:20px}
     }
 
