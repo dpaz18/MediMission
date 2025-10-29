@@ -213,7 +213,7 @@
 <div class="chat-header">
 <div class="status-indicator"></div>
 <div class="chat-header-content">
-<h1>Luna 🏥</h1>
+<h1>Luna 🌙</h1>
 <p>MediMission Medical Assistant</p>
 </div>
 </div>
@@ -485,6 +485,11 @@ document.addEventListener("DOMContentLoaded", async function () {
 
   // Pre-warm thread for faster first response
   initializeThread();
+
+  // Add automatic welcome message after a short delay
+  setTimeout(() => {
+    addMessage("Hey there! I'm Luna 👋\n\nReady to take control of your health? Let's talk about weight loss, sexual wellness, or IV hydration — whatever helps you feel your best.\n\n💬 Which one would you like to learn more about? Hablo Español", "bot-message");
+  }, 800);
 
   const input = document.getElementById("user-input");
   input.addEventListener("keydown", function (event) {
